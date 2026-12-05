@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P10">
+  <title id="title">Ler o verbo, a abrangência e a evidência de uso</title>
+  <desc id="description">A interpretação reconstrói a ação pedida, sua abrangência, a evidência de uso e a condição da nota. Existência, uso, bloqueio e melhoria pedem demonstrações diferentes. O registro explica qual requisito observado distingue a nota pretendida da anterior, com contraprova e confiança sustentadas pela rubrica específica.</desc>
+  <defs><marker id="arrow-13.1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-13.1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="260" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <rect x="64" y="40" width="206" height="126" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="167.0" y="80.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Pergunta</text>
+    <text x="167.0" y="114.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Verbo e prática</text>
+    <text x="167.0" y="140.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Condição específica</text>
+    <rect x="310" y="40" width="206" height="126" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="413.0" y="80.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Cobertura</text>
+    <text x="413.0" y="114.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Equipes e soluções</text>
+    <text x="413.0" y="140.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Casos exigidos</text>
+    <rect x="556" y="40" width="206" height="126" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="659.0" y="80.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Evidência</text>
+    <text x="659.0" y="114.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Uso e consequência</text>
+    <text x="659.0" y="140.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Contraprova procurada</text>
+    <rect x="802" y="40" width="214" height="126" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="909.0" y="80.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Nota</text>
+    <text x="909.0" y="114.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Rubrica da pergunta</text>
+    <text x="909.0" y="140.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Justificativa e confiança</text>
+    <path d="M 270 103 H 298" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-13.1)" data-connector="true"/>
+    <path d="M 516 103 H 544" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-13.1)" data-connector="true"/>
+    <path d="M 762 103 H 790" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-13.1)" data-connector="true"/>
+    <rect x="64" y="190" width="952" height="74" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540" y="222" font-size="20" text-anchor="middle" font-weight="700" fill="#233238">Condição demonstrada</text>
+    <text x="540" y="248" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Explicar o requisito observado que distingue a nota pretendida da anterior.</text>
+  </g>
+</svg>

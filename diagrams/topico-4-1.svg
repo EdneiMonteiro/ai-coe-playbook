@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P10">
+  <title id="title">Identificar a decisão antes de distribuir os papéis</title>
+  <desc id="description">A cadeia começa pela definição do ato: testar, avaliar, autorizar ou pausar. O mandato delimita a alçada; a designação atribui responsável, meios e capacidade de intervir. O registro vincula objeto, evidência, condições e restrições à decisão concreta. A prestação de contas acompanha os efeitos e promove correções.</desc>
+  <defs>
+    <marker id="arrow-41" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238" text-anchor="middle">
+    <rect x="40" y="20" width="1000" height="260" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+
+    <g fill="#ffffff" stroke="#34464b" stroke-width="1.5">
+      <rect x="64" y="40" width="206" height="126" rx="8"/>
+      <rect x="310" y="40" width="206" height="126" rx="8"/>
+      <rect x="556" y="40" width="206" height="126" rx="8"/>
+      <rect x="802" y="40" width="214" height="126" rx="8"/>
+    </g>
+    <g fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-41)" data-connector="rastreabilidade">
+      <path d="M 270 103 H 298"/>
+      <path d="M 516 103 H 544"/>
+      <path d="M 762 103 H 790"/>
+    </g>
+    <g font-size="22" font-weight="700">
+      <text x="167" y="77">Ato definido</text>
+      <text x="413" y="77">Mandato</text>
+      <text x="659" y="77">Designação</text>
+      <text x="909" y="77">Registro</text>
+    </g>
+    <g font-size="17">
+      <text x="167" y="111">Testar, avaliar,</text>
+      <text x="167" y="139">autorizar ou pausar</text>
+      <text x="413" y="111">Competência e alçada</text>
+      <text x="413" y="139">Limites institucionais</text>
+      <text x="659" y="111">Responsável e meios</text>
+      <text x="659" y="139">Poder de intervir</text>
+      <text x="909" y="111">Objeto e evidência</text>
+      <text x="909" y="139">Condições e restrições</text>
+    </g>
+
+    <rect x="64" y="190" width="952" height="74" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540" y="222" font-size="20" font-weight="700">Prestação de contas</text>
+    <text x="540" y="248" font-size="17" fill="#30585b">Explicar a escolha, acompanhar efeitos e promover correções.</text>
+  </g>
+</svg>

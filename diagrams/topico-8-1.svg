@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P03">
+  <title id="title">Responsabilidades na contratação de infraestrutura</title>
+  <desc id="description">A contratação define a parcela técnica assumida pelo fornecedor e as obrigações remanescentes da organização. A infraestrutura própria acrescenta administração, atualização e capacidade. Em ambas as alternativas, produto define dados, finalidade, permissões, qualidade e operação. A decisão considera o serviço, o contrato e a capacidade real de sustentação.</desc>
+  <defs><marker id="arrow-81" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-81" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="465" height="202" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="40" y="20" width="465" height="58" rx="12" fill="#e2eceb" stroke="#34464b" stroke-width="1.5"/>
+    <text x="272.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Serviço contratado</text>
+    <path d="M 64 128 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 64 170 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <rect x="575" y="20" width="465" height="202" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="575" y="20" width="465" height="58" rx="12" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="807.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Infraestrutura própria</text>
+    <path d="M 599 128 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 599 170 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <text x="64" y="112" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Infraestrutura</text>
+    <text x="205" y="112" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Conforme serviço e contrato</text>
+    <text x="599" y="112" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Infraestrutura</text>
+    <text x="740" y="112" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Administrar e atualizar</text>
+    <text x="64" y="154" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Capacidade</text>
+    <text x="205" y="154" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Gerir limites e dependências</text>
+    <text x="599" y="154" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Capacidade</text>
+    <text x="740" y="154" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Sustentar recursos</text>
+    <text x="64" y="196" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Uso</text>
+    <text x="205" y="196" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Definir dados e permissões</text>
+    <text x="599" y="196" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Uso</text>
+    <text x="740" y="196" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Definir dados e permissões</text>
+    <rect x="40" y="232" width="1000" height="48" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540.0" y="262.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Em ambos: avaliar respostas, finalidade e capacidade operacional.</text>
+  </g>
+</svg>

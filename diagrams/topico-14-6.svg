@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P01">
+  <title id="title">Propagar confiança antes de agregar</title>
+  <desc id="description">Em auditoria/investimento, baixa confiança exige reduzir 0,5 ponto na pergunta ou marcá-la inconclusiva, mantendo a faixa de 0 a 4. Registrar nota inicial, justificativa e nota final; um valor já ajustado é tratado uma única vez. Um desconto de 0,5 reduz a média de cinco perguntas em 0,10 e, com peso de 10%, a média geral em 0,01. Uma crítica ajustada abaixo de 2 pode exigir revisão, independentemente da média. Inconclusões permanecem explícitas e preservam o alcance provisório da conclusão.</desc>
+  <defs><marker id="arrow-14.6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-14.6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="260" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <rect x="64" y="44" width="212" height="130" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="170.0" y="86.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Resposta</text>
+    <text x="170.0" y="120.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Nota inicial e evidência</text>
+    <text x="170.0" y="146.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Modo do assessment</text>
+    <rect x="316" y="32" width="200" height="154" rx="18" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="416.0" y="86.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Confiança</text>
+    <text x="416.0" y="120.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Tratar na pergunta</text>
+    <text x="416.0" y="146.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Ajuste uma vez</text>
+    <rect x="556" y="44" width="200" height="130" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="656.0" y="86.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Médias</text>
+    <text x="656.0" y="120.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Nota final propagada</text>
+    <text x="656.0" y="146.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Denominadores fixos</text>
+    <rect x="796" y="44" width="220" height="130" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="906.0" y="86.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Conclusão</text>
+    <text x="906.0" y="120.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Críticas e limiares</text>
+    <text x="906.0" y="146.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Lacunas explícitas</text>
+    <path d="M 276 109 H 304" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-14.6)" data-connector="true"/>
+    <path d="M 516 109 H 544" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-14.6)" data-connector="true"/>
+    <path d="M 756 109 H 784" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-14.6)" data-connector="true"/>
+    <path d="M 416 186 V 212" fill="none" stroke="#30585b" stroke-width="1.8" stroke-dasharray="6 4" data-connector="true"/>
+    <rect x="64" y="212" width="952" height="68" rx="8" fill="#ffffff" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540" y="240" font-size="17" text-anchor="middle" font-weight="700" fill="#30585b">Baixa confiança em auditoria/investimento: -0,5 ponto ou inconclusão.</text>
+    <text x="540" y="264" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Exemplo por pergunta: -0,10 na dimensão e -0,01 na média com peso de 10%.</text>
+  </g>
+</svg>

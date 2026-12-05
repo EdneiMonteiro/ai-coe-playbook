@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P08">
+  <title id="title">Medir recuperação, resposta e comportamento permitido</title>
+  <desc id="description">A recuperação mede precisão e revocação sobre passagens relevantes distintas, com duplicatas normalizadas e denominadores definidos. A resposta distingue sustentação da correção da tarefa; a execução verifica autorização e efeito. No exemplo, duas passagens relevantes entre quatro recuperadas e três esperadas dão precisão 50% e revocação cerca de 66,67%. Falhas essenciais são examinadas separadamente.</desc>
+  <defs><marker id="arrow-10.4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-10.4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="280" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <rect x="58" y="34" width="184" height="46" rx="6" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="150.0" y="63.0" font-size="17" text-anchor="middle" font-weight="700" fill="#233238">Camada</text>
+    <rect x="252" y="34" width="236" height="46" rx="6" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="370.0" y="63.0" font-size="17" text-anchor="middle" font-weight="700" fill="#233238">Indicador</text>
+    <rect x="500" y="34" width="236" height="46" rx="6" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="618.0" y="63.0" font-size="17" text-anchor="middle" font-weight="700" fill="#233238">Unidade</text>
+    <rect x="748" y="34" width="272" height="46" rx="6" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="884.0" y="63.0" font-size="17" text-anchor="middle" font-weight="700" fill="#233238">Verificação</text>
+    <rect x="58" y="92" width="184" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="150.0" y="120.0" font-size="16" text-anchor="middle" font-weight="700" fill="#30585b">Recuperação</text>
+    <rect x="252" y="92" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="370.0" y="120.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Precisão e revocação</text>
+    <rect x="500" y="92" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="618.0" y="120.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Passagens distintas</text>
+    <rect x="748" y="92" width="272" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="884.0" y="120.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Normalizar duplicatas</text>
+    <rect x="58" y="146" width="184" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="150.0" y="174.0" font-size="16" text-anchor="middle" font-weight="700" fill="#30585b">Resposta</text>
+    <rect x="252" y="146" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="370.0" y="174.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Sustentação e correção</text>
+    <rect x="500" y="146" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="618.0" y="174.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Afirmações e tarefa</text>
+    <rect x="748" y="146" width="272" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="884.0" y="174.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Conferir rubricas próprias</text>
+    <rect x="58" y="200" width="184" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="150.0" y="228.0" font-size="16" text-anchor="middle" font-weight="700" fill="#30585b">Execução</text>
+    <rect x="252" y="200" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="370.0" y="228.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Autorização e efeito</text>
+    <rect x="500" y="200" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="618.0" y="228.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Operações e objetos</text>
+    <rect x="748" y="200" width="272" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="884.0" y="228.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Falhas impeditivas próprias</text>
+    <rect x="40" y="256" width="1000" height="44" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540.0" y="284.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Exemplo: precisão 2/4 = 50%; revocação 2/3, cerca de 66,67%.</text>
+  </g>
+</svg>

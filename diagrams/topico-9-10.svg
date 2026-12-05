@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P09">
+  <title id="title">Verificar o percurso completo e localizar a falha</title>
+  <desc id="description">A investigação segue a requisição, identidades, versões, proposta e autorização. Localiza falhas na busca, no contexto, na geração ou na execução e mantém a evidência protegida. A correção repete testes positivos e negativos e verifica limites e contenção. Uma fonte, ferramenta ou configuração nova pode reabrir a avaliação.</desc>
+  <defs><marker id="arrow-9.10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-9.10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="260" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <rect x="80" y="38" width="260" height="112" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="210.0" y="71.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Seguir requisição</text>
+    <text x="210.0" y="105.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Identidade e versões</text>
+    <text x="210.0" y="131.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Proposta e autorização</text>
+    <rect x="410" y="38" width="260" height="112" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="540.0" y="71.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Localizar falha</text>
+    <text x="540.0" y="105.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Busca, contexto ou ação</text>
+    <text x="540.0" y="131.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Evidência protegida</text>
+    <rect x="740" y="38" width="260" height="112" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="870.0" y="71.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Corrigir e testar</text>
+    <text x="870.0" y="105.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Testes positivos e negativos</text>
+    <text x="870.0" y="131.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Limites e contenção</text>
+    <path d="M 340 94 H 398" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-9.10)" data-connector="true"/>
+    <path d="M 670 94 H 728" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-9.10)" data-connector="true"/>
+    <path d="M 870 150 V 223 H 752" fill="none" stroke="#30585b" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#return-9.10)" data-connector="true"/>
+    <path d="M 340 223 H 210 V 162" fill="none" stroke="#30585b" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#return-9.10)" data-connector="true"/>
+    <rect x="340" y="184" width="400" height="78" rx="10" fill="#e2eceb" stroke="#30585b" stroke-width="1.6"/>
+    <text x="540" y="215" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Novo caminho ou versão</text>
+    <text x="540" y="243" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Fonte, ferramenta ou configuração</text>
+  </g>
+</svg>

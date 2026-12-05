@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P01">
+  <title id="title">Manter independência, recurso e substituição</title>
+  <desc id="description">Dois percursos distintos passam por verificações próprias. O recurso apresenta critério e evidência para reexame por instância competente, com registros acessíveis, liberdade de conclusão e independência quando exigida. A decisão preserva o histórico; alterar uma restrição vigente exige decisão competente. Na ausência do titular, a continuidade depende de substituto com capacidade, acessos, delegação, limites e canal de escalada.</desc>
+  <defs>
+    <marker id="arrow-46" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238" text-anchor="middle">
+    <rect x="40" y="20" width="1000" height="280" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+
+    <g fill="#ffffff" stroke="#34464b" stroke-width="1.5">
+      <rect x="64" y="38" width="236" height="100" rx="8"/>
+      <rect x="780" y="38" width="236" height="100" rx="8"/>
+      <rect x="64" y="180" width="236" height="100" rx="8"/>
+      <rect x="780" y="180" width="236" height="100" rx="8"/>
+    </g>
+    <g fill="#e2eceb" stroke="#30585b" stroke-width="1.8">
+      <rect x="366" y="30" width="348" height="116" rx="18"/>
+      <rect x="366" y="172" width="348" height="116" rx="18"/>
+    </g>
+    <g fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-46)" data-connector="verificacoes">
+      <path d="M 300 88 H 354"/>
+      <path d="M 714 88 H 768"/>
+      <path d="M 300 230 H 354"/>
+      <path d="M 714 230 H 768"/>
+    </g>
+
+    <text x="182" y="78" font-size="22" font-weight="700">Recurso</text>
+    <text x="182" y="110" font-size="17">Critério e nova evidência</text>
+    <text x="540" y="65" font-size="22" font-weight="700">Instância competente</text>
+    <text x="540" y="94" font-size="17">Registros acessíveis</text>
+    <text x="540" y="120" font-size="17">Liberdade de conclusão</text>
+    <text x="898" y="78" font-size="22" font-weight="700">Registro</text>
+    <text x="898" y="110" font-size="17">Decisão e histórico</text>
+
+    <text x="64" y="165" text-anchor="start" font-size="16" fill="#30585b">Alterar restrição exige decisão.</text>
+
+    <text x="182" y="220" font-size="22" font-weight="700">Titular ausente</text>
+    <text x="182" y="252" font-size="17">Substituto designado</text>
+    <text x="540" y="207" font-size="22" font-weight="700">Substituto preparado</text>
+    <text x="540" y="236" font-size="17">Capacidade e acessos</text>
+    <text x="540" y="262" font-size="17">Delegação e limites</text>
+    <text x="898" y="220" font-size="22" font-weight="700">Continuidade</text>
+    <text x="898" y="252" font-size="17">Canal e escalada</text>
+  </g>
+</svg>

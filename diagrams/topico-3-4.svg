@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P08">
+  <title id="title">Como combinar capacidades comuns e conhecimento de domínio</title>
+  <desc id="description">Exemplo de distribuição por atividade no modelo federado. O núcleo comum mantém formatos e padrões e coordena interfaces. A plataforma oferece registros, acesso, implantação e observação. Produto e domínio definem critérios da atividade, configuram a aplicação, verificam a cobertura dos recursos e respondem pela operação. O mandato explicita os responsáveis e permite combinar execução central e apoio consultivo conforme a necessidade.</desc>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238" text-anchor="middle">
+    <rect x="40" y="20" width="1000" height="280" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+
+    <g fill="#e2eceb" stroke="#30585b" stroke-width="1.4">
+      <rect x="60" y="38" width="180" height="50" rx="6"/>
+      <rect x="252" y="38" width="236" height="50" rx="6"/>
+      <rect x="500" y="38" width="236" height="50" rx="6"/>
+      <rect x="748" y="38" width="272" height="50" rx="6"/>
+    </g>
+    <g font-size="19" font-weight="700">
+      <text x="150" y="70">Atividade</text>
+      <text x="370" y="70">Núcleo comum</text>
+      <text x="618" y="70">Plataforma</text>
+      <text x="884" y="70">Produto e domínio</text>
+    </g>
+
+    <g fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3">
+      <rect x="60" y="100" width="180" height="54" rx="6"/>
+      <rect x="252" y="100" width="236" height="54" rx="6"/>
+      <rect x="500" y="100" width="236" height="54" rx="6"/>
+      <rect x="748" y="100" width="272" height="54" rx="6"/>
+      <rect x="60" y="166" width="180" height="54" rx="6"/>
+      <rect x="252" y="166" width="236" height="54" rx="6"/>
+      <rect x="500" y="166" width="236" height="54" rx="6"/>
+      <rect x="748" y="166" width="272" height="54" rx="6"/>
+      <rect x="60" y="232" width="180" height="54" rx="6"/>
+      <rect x="252" y="232" width="236" height="54" rx="6"/>
+      <rect x="500" y="232" width="236" height="54" rx="6"/>
+      <rect x="748" y="232" width="272" height="54" rx="6"/>
+    </g>
+
+    <g font-size="17" font-weight="700" fill="#30585b">
+      <text x="150" y="133">Avaliação</text>
+      <text x="150" y="199">Implantação</text>
+      <text x="150" y="265">Operação</text>
+    </g>
+    <g font-size="17">
+      <text x="370" y="133">Formato de avaliação</text>
+      <text x="618" y="133">Registros de execução</text>
+      <text x="884" y="133">Critérios da atividade</text>
+      <text x="370" y="199">Padrões compartilhados</text>
+      <text x="618" y="199">Acesso e implantação</text>
+      <text x="884" y="199">Configurar a aplicação</text>
+      <text x="370" y="265">Coordenar interfaces</text>
+      <text x="618" y="265">Recursos de observação</text>
+      <text x="884" y="265">Verificar cobertura e operar</text>
+    </g>
+  </g>
+</svg>

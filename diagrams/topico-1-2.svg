@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description">
+  <title id="title">Componentes da solução de IA e reavaliação do uso após mudanças</title>
+  <desc id="description">Camadas aninhadas mostram o modelo dentro da aplicação, que recebe dados e entrega resultados no processo de trabalho com pessoas. Quando esse conjunto muda, é necessário identificar o que mudou, rever as evidências válidas e reavaliar o uso e os riscos.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="182" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <text x="64" y="48" font-size="15" font-weight="700" fill="#30585b">PROCESSO DE TRABALHO E PESSOAS: usam, conferem e respondem pelo resultado</text>
+
+    <rect x="64" y="72" width="180" height="106" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <g text-anchor="middle">
+      <text x="154" y="114" font-size="21" font-weight="700">Dados</text>
+      <text x="154" y="142" font-size="16" fill="#30585b">Fontes e documentos</text>
+    </g>
+
+    <rect x="292" y="64" width="496" height="122" rx="10" fill="#ffffff" stroke="#34464b" stroke-width="1.6"/>
+    <text x="540" y="92" text-anchor="middle" font-size="20" font-weight="700">Aplicação</text>
+    <text x="540" y="114" text-anchor="middle" font-size="16" fill="#30585b">Seleção de entradas, regras e integrações</text>
+    <rect x="390" y="126" width="300" height="46" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.6"/>
+    <text x="540" y="155" text-anchor="middle" font-size="18" font-weight="700">Modelo: previsão ou geração</text>
+
+    <rect x="836" y="72" width="180" height="106" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <g text-anchor="middle">
+      <text x="926" y="114" font-size="21" font-weight="700">Resultado</text>
+      <text x="926" y="142" font-size="16" fill="#30585b">Exibição ou gravação</text>
+    </g>
+
+    <g fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow)">
+      <path d="M 244 125 H 282"/>
+      <path d="M 788 125 H 826"/>
+    </g>
+
+    <rect x="40" y="216" width="1000" height="64" rx="10" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="64" y="254" font-size="15" font-weight="700" fill="#30585b">SE ALGO MUDAR:</text>
+    <g fill="#ffffff" stroke="#30585b" stroke-width="1.3">
+      <rect x="224" y="228" width="236" height="40" rx="6"/>
+      <rect x="502" y="228" width="236" height="40" rx="6"/>
+      <rect x="780" y="228" width="236" height="40" rx="6"/>
+    </g>
+    <g fill="none" stroke="#30585b" stroke-width="1.6" marker-end="url(#arrow)">
+      <path d="M 460 248 H 492"/>
+      <path d="M 738 248 H 770"/>
+    </g>
+    <g text-anchor="middle" font-size="16" font-weight="700">
+      <text x="342" y="254">1. Localizar a mudança</text>
+      <text x="620" y="254">2. Rever as evidências</text>
+      <text x="898" y="254">3. Reavaliar uso e risco</text>
+    </g>
+  </g>
+</svg>

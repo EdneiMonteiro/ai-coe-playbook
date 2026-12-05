@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P07">
+  <title id="title">Escolher o grau de geração e de autonomia pela tarefa</title>
+  <desc id="description">Três opções ilustram variabilidade de execução: buscar uma fonte, gerar com sequência programada ou permitir que o agente escolha etapas. A escolha depende de uma limitação demonstrada na tarefa e da capacidade de avaliar e operar. Mais escolhas exigem limites, condições de parada e contenção implementados no programa.</desc>
+  <defs><marker id="arrow-9.1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-9.1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="280" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <text x="64" y="55" font-size="22" text-anchor="start" font-weight="700" fill="#233238">Variabilidade de execução</text>
+    <rect x="64" y="160" width="292" height="84" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="210.0" y="192.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Busca</text>
+    <text x="210.0" y="224.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Localizar e ler a fonte</text>
+    <rect x="394" y="118" width="292" height="126" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="540.0" y="158.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Geração em fluxo</text>
+    <text x="540.0" y="192.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Combinar trechos</text>
+    <text x="540.0" y="218.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Sequência programada</text>
+    <rect x="724" y="72" width="292" height="172" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="870.0" y="120.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Agente</text>
+    <text x="870.0" y="150.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Escolher etapas</text>
+    <text x="870.0" y="174.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Limites no programa</text>
+    <text x="870.0" y="198.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Parada e contenção</text>
+    <rect x="64" y="256" width="952" height="44" rx="8" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.5"/>
+    <text x="540.0" y="284.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Escolher a opção que resolve a limitação demonstrada da tarefa.</text>
+  </g>
+</svg>

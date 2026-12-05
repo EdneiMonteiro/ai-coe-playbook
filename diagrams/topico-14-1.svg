@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P03">
+  <title id="title">Distinguir nota de pergunta e nível de maturidade</title>
+  <desc id="description">Notas de perguntas variam de 0 a 4; o método tem quatro níveis, de 1 a 4. Cada dimensão contém cinco perguntas. Na referência simples, a média geral M é a soma das cinquenta notas dividida por cinquenta. Os intervalos exatos classificam as médias das dimensões e a média geral bruta; os tetos são aplicados depois ao nível geral. Um valor 1,499 permanece no nível 1. Os valores são pontos da escala, com origem dos ajustes registrada.</desc>
+  <defs><marker id="arrow-14.1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-14.1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="465" height="226" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="40" y="20" width="465" height="58" rx="12" fill="#e2eceb" stroke="#34464b" stroke-width="1.5"/>
+    <text x="272.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Notas e médias</text>
+    <path d="M 64 128 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 64 168 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 64 208 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <rect x="575" y="20" width="465" height="226" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="575" y="20" width="465" height="58" rx="12" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="807.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Média exata e nível bruto</text>
+    <path d="M 599 128 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 599 168 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 599 208 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <text x="64" y="109" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Nota da pergunta: de 0 a 4</text>
+    <text x="599" y="109" font-size="17" text-anchor="start" font-weight="400" fill="#233238">0 ≤ M &lt; 1,50: 1 Reativo</text>
+    <text x="64" y="149" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Dimensão: soma das 5 notas / 5</text>
+    <text x="599" y="149" font-size="17" text-anchor="start" font-weight="400" fill="#233238">1,50 ≤ M &lt; 2,50: 2 Executor</text>
+    <text x="64" y="189" font-size="17" text-anchor="start" font-weight="400" fill="#233238">M simples: soma das 50 notas / 50</text>
+    <text x="599" y="189" font-size="17" text-anchor="start" font-weight="400" fill="#233238">2,50 ≤ M &lt; 3,50: 3 Habilitador</text>
+    <text x="64" y="229" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Unidade: ponto da escala</text>
+    <text x="599" y="229" font-size="17" text-anchor="start" font-weight="400" fill="#233238">3,50 ≤ M ≤ 4,00: 4 Transformador</text>
+    <rect x="40" y="256" width="1000" height="44" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540.0" y="284.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Classificar a média exata antes de arredondar; aplicar depois os tetos ao nível.</text>
+  </g>
+</svg>

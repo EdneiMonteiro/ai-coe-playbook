@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P02">
+  <title id="title">Delimitar a medição ambiental</title>
+  <desc id="description">A fronteira identifica componentes, período, fontes e parcelas incluídas. A intensidade de carbono do software considera energia multiplicada pela intensidade de carbono e a parcela de emissões incorporadas do hardware, divididas por respostas úteis comparáveis. Energia é medida em kWh, intensidade em gCO2e/kWh e emissões em gCO2e, dióxido de carbono equivalente. Dados ausentes exigem modelagem justificada ou declaração da lacuna.</desc>
+  <defs><marker id="arrow-10.10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-10.10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="280" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <text x="64" y="55" font-size="22" text-anchor="start" font-weight="700" fill="#233238">Fronteira do serviço</text>
+    <text x="64" y="81" font-size="17" text-anchor="start" font-weight="400" fill="#30585b">Período, fontes e parcelas declaradas</text>
+    <rect x="64" y="98" width="560" height="128" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="344.0" y="139.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Operação e hardware</text>
+    <text x="344.0" y="173.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Processamento, busca, rede e armazenamento</text>
+    <text x="344.0" y="199.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Registros, avaliações, cópias e reserva</text>
+    <rect x="648" y="98" width="368" height="128" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="832.0" y="139.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Unidade funcional</text>
+    <text x="832.0" y="173.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Resposta útil definida</text>
+    <text x="832.0" y="199.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Mesma tarefa e período</text>
+    <rect x="64" y="242" width="952" height="44" rx="8" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.5"/>
+    <text x="540.0" y="270.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">(energia × intensidade de carbono + emissões incorporadas) / respostas úteis</text>
+  </g>
+</svg>

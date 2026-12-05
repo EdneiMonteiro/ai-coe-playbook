@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P03">
+  <title id="title">Avaliar a ligação entre plataforma e produto</title>
+  <desc id="description">P5 examina observabilidade oferecida pela plataforma; L4 examina instrumentação e reação em soluções. F1 trata atribuição de custos, enquanto F4 trata custo por unidade de resultado com período e denominador. A evidência percorre evento, versão, alerta, destinatário, ação e conclusão. Lacuna de adoção exige exame de soluções e registro da cobertura própria de cada evidência.</desc>
+  <defs><marker id="arrow-13.3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-13.3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="465" height="202" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="40" y="20" width="465" height="58" rx="12" fill="#e2eceb" stroke="#34464b" stroke-width="1.5"/>
+    <text x="272.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Capacidade comum</text>
+    <path d="M 64 128 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 64 170 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <rect x="575" y="20" width="465" height="202" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="575" y="20" width="465" height="58" rx="12" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="807.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Uso por aplicação</text>
+    <path d="M 599 128 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 599 170 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <text x="64" y="112" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Telemetria</text>
+    <text x="205" y="112" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Sinais oferecidos e acesso</text>
+    <text x="599" y="112" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Telemetria</text>
+    <text x="740" y="112" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Instrumentação e alertas</text>
+    <text x="64" y="154" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Custo</text>
+    <text x="205" y="154" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Medição e atribuição</text>
+    <text x="599" y="154" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Custo</text>
+    <text x="740" y="154" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Resultado útil e período</text>
+    <text x="64" y="196" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Evidência</text>
+    <text x="205" y="196" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Serviço e configuração</text>
+    <text x="599" y="196" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Evidência</text>
+    <text x="740" y="196" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Execução, responsável e reação</text>
+    <rect x="40" y="232" width="1000" height="48" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540.0" y="262.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Confrontar capacidade, uso e unidade de negócio em evidências rastreáveis.</text>
+  </g>
+</svg>

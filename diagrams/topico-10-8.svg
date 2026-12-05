@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P07">
+  <title id="title">Controlar consumo e demonstrar o efeito dos limites</title>
+  <desc id="description">Orçamento, alerta, quota e limite de taxa têm efeitos distintos. O método local exige interrupção financeira automática e controle de tentativas e ramificações nos usos previstos. O teste demonstra o bloqueio de novas chamadas. Custos fixos, trabalho em andamento e atraso de cobrança permanecem considerados ao informar o alcance do corte.</desc>
+  <defs><marker id="arrow-10.8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-10.8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="280" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <rect x="64" y="86" width="280" height="140" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="204.0" y="133.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Consumo da tarefa</text>
+    <text x="204.0" y="167.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Chamadas e ramificações</text>
+    <text x="204.0" y="193.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Tentativas e duração</text>
+    <path d="M 344 156 H 378" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-10.8)" data-connector="true"/>
+    <rect x="390" y="44" width="200" height="196" rx="18" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="490.0" y="104.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Limite</text>
+    <text x="490.0" y="134.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Configurado</text>
+    <text x="490.0" y="158.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Corte automático</text>
+    <text x="490.0" y="182.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Ensaiado em teste</text>
+    <rect x="620" y="52" width="4" height="180" rx="0" fill="#30585b" stroke="#30585b" stroke-width="1"/>
+    <path d="M 590 88 H 660" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-10.8)" data-connector="true"/>
+    <path d="M 590 196 H 660" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-10.8)" data-connector="true"/>
+    <rect x="672" y="44" width="344" height="88" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="844.0" y="78.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Novas chamadas</text>
+    <text x="844.0" y="110.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Bloquear ao atingir o limite</text>
+    <rect x="672" y="152" width="344" height="88" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="844.0" y="186.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Custos remanescentes</text>
+    <text x="844.0" y="218.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Fixos e trabalho em andamento</text>
+    <rect x="64" y="256" width="952" height="44" rx="8" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.5"/>
+    <text x="540.0" y="284.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Verificar o corte e informar custos que continuam após o limite.</text>
+  </g>
+</svg>

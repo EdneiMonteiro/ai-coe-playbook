@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P01">
+  <title id="title">Da resposta à execução de uma ação</title>
+  <desc id="description">Um agente ou fluxo propõe etapas e ferramentas. Quando prevista, a revisão humana examina a ação, o objeto e os efeitos antes da execução. O sistema executor verifica identidade, objeto e permissão em cada chamada e limita os privilégios da ferramenta. A recusa ou o acesso negado bloqueia a execução. Fontes e retornos externos podem carregar instruções indevidas, cuja influência exige contenção também fora do modelo.</desc>
+  <defs>
+    <marker id="arrow-24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238" text-anchor="middle">
+    <rect x="40" y="20" width="1000" height="260" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+
+    <g fill="#ffffff" stroke="#34464b" stroke-width="1.5">
+      <rect x="64" y="44" width="200" height="130" rx="8"/>
+      <rect x="460" y="44" width="160" height="130" rx="8"/>
+      <rect x="836" y="44" width="180" height="130" rx="8"/>
+    </g>
+    <g fill="#e2eceb" stroke="#30585b" stroke-width="1.8">
+      <rect x="288" y="32" width="148" height="154" rx="18"/>
+      <rect x="644" y="32" width="168" height="154" rx="18"/>
+    </g>
+    <g fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-24)" data-connector="acao">
+      <path d="M 264 109 H 280"/>
+      <path d="M 436 109 H 452"/>
+      <path d="M 620 109 H 636"/>
+      <path d="M 812 109 H 828"/>
+    </g>
+
+    <text x="164" y="83" font-size="21" font-weight="700">Agente ou fluxo</text>
+    <text x="164" y="117" font-size="17">Propõe etapas</text>
+    <text x="164" y="141" font-size="17">e ferramentas</text>
+
+    <text x="362" y="65" font-size="20" font-weight="700">Revisão</text>
+    <text x="362" y="91" font-size="17" font-weight="700">humana</text>
+    <text x="362" y="124" font-size="15" fill="#30585b">Ação e efeitos</text>
+    <text x="362" y="154" font-size="15" fill="#30585b">Quando prevista</text>
+
+    <text x="540" y="83" font-size="21" font-weight="700">Chamada</text>
+    <text x="540" y="117" font-size="17">Ação e objeto</text>
+    <text x="540" y="141" font-size="17">especificados</text>
+
+    <text x="728" y="65" font-size="20" font-weight="700">Autorização</text>
+    <text x="728" y="95" font-size="16" fill="#30585b">Identidade,</text>
+    <text x="728" y="119" font-size="16" fill="#30585b">objeto e permissão</text>
+    <text x="728" y="158" font-size="15" font-weight="700" fill="#30585b">No executor</text>
+
+    <text x="926" y="83" font-size="21" font-weight="700">Execução</text>
+    <text x="926" y="117" font-size="17">Ferramenta com</text>
+    <text x="926" y="141" font-size="17">privilégios mínimos</text>
+
+    <path d="M 362 186 V 212 M 728 186 V 212" fill="none" stroke="#30585b" stroke-width="1.6" stroke-dasharray="6 4" data-connector="recusa"/>
+    <rect x="64" y="212" width="952" height="68" rx="8" fill="#ffffff" stroke="#30585b" stroke-width="1.5"/>
+    <g fill="#30585b" font-size="17">
+      <text x="540" y="240" font-weight="700">Recusa ou acesso negado: bloquear a execução.</text>
+      <text x="540" y="264">Texto externo pode conter instruções indevidas.</text>
+    </g>
+  </g>
+</svg>

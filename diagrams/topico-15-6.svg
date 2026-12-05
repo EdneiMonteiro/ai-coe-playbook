@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P02">
+  <title id="title">Construir o argumento financeiro com unidade e período</title>
+  <desc id="description">O custo unitário divide o custo atribuível pelas unidades válidas no mesmo período. A fronteira declara componentes incluídos, rateio, moeda, volume e condições de qualidade. Comparar alternativas exige escopo e horizonte comuns. Custos fixos e variáveis, quando conhecidos, são estimados separadamente e somados uma única vez. Tempo liberado, benefício previsto e teto de multa exigem fundamentação própria antes de qualquer interpretação como economia, realização ou perda esperada.</desc>
+  <defs><marker id="arrow-15.6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-15.6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="280" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <text x="64" y="55" font-size="22" text-anchor="start" font-weight="700" fill="#233238">Unidade e período</text>
+    <text x="64" y="81" font-size="17" text-anchor="start" font-weight="400" fill="#30585b">Moeda, volume e qualidade declarados</text>
+    <rect x="64" y="100" width="560" height="128" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="344.0" y="141.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Custo atribuível</text>
+    <text x="344.0" y="175.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Modelo, busca, armazenamento e ferramentas</text>
+    <text x="344.0" y="201.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Registros, avaliações, licenças, trabalho humano</text>
+    <rect x="648" y="100" width="368" height="128" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="832.0" y="141.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Unidades válidas</text>
+    <text x="832.0" y="175.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Resultado útil definido</text>
+    <text x="832.0" y="201.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Mesmo período e escopo</text>
+    <rect x="64" y="244" width="952" height="44" rx="8" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.5"/>
+    <text x="540.0" y="272.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Custo unitário = custo atribuível / unidades válidas, no mesmo período.</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P07">
+  <title id="title">Distinguir formalização, cobertura e melhoria</title>
+  <desc id="description">A escala das perguntas vai de 0 a 4. Nota 0 corresponde à prática ausente ou não evidenciada; nota 1, à prática informal. As condições de 2, 3 e 4 pertencem à rubrica específica. A avaliação verifica cobertura e efeito: um gate manual formal pode demonstrar bloqueio, enquanto automação contornável exige exame do efeito. Em G4, uma contratação apenas discutida permanece sem teste evidenciado e corresponde a 0.</desc>
+  <defs><marker id="arrow-13.2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-13.2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="280" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <text x="64" y="55" font-size="22" text-anchor="start" font-weight="700" fill="#233238">Escala da pergunta</text>
+    <rect x="64" y="136" width="172" height="108" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="150.0" y="167.0" font-size="20" text-anchor="middle" font-weight="700" fill="#233238">0</text>
+    <text x="150.0" y="201.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Prática ausente</text>
+    <text x="150.0" y="227.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">ou não evidenciada</text>
+    <rect x="259" y="114" width="172" height="130" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="345.0" y="156.0" font-size="20" text-anchor="middle" font-weight="700" fill="#233238">1</text>
+    <text x="345.0" y="190.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Prática</text>
+    <text x="345.0" y="216.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">informal</text>
+    <rect x="454" y="92" width="172" height="152" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="540.0" y="145.0" font-size="20" text-anchor="middle" font-weight="700" fill="#233238">2</text>
+    <text x="540.0" y="179.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Prática parcial</text>
+    <text x="540.0" y="205.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">conforme a rubrica</text>
+    <rect x="649" y="70" width="172" height="174" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="735.0" y="134.0" font-size="20" text-anchor="middle" font-weight="700" fill="#233238">3</text>
+    <text x="735.0" y="168.0" font-size="16" text-anchor="middle" font-weight="400" fill="#30585b">Padrão em uso</text>
+    <text x="735.0" y="194.0" font-size="16" text-anchor="middle" font-weight="400" fill="#30585b">Efeito verificado</text>
+    <rect x="844" y="48" width="172" height="196" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="930.0" y="123.0" font-size="20" text-anchor="middle" font-weight="700" fill="#233238">4</text>
+    <text x="930.0" y="157.0" font-size="16" text-anchor="middle" font-weight="400" fill="#30585b">Melhoria</text>
+    <text x="930.0" y="183.0" font-size="16" text-anchor="middle" font-weight="400" fill="#30585b">demonstrada</text>
+    <rect x="64" y="256" width="952" height="44" rx="8" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.5"/>
+    <text x="540.0" y="284.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">As condições de 2, 3 e 4 dependem da rubrica específica da pergunta.</text>
+  </g>
+</svg>

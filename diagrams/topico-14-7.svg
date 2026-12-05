@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P03">
+  <title id="title">Conferir a entrada e distinguir execução de validação</title>
+  <desc id="description">Conferir cinquenta IDs únicos, dimensões corretas, onze marcas críticas, notas de 0 a 4 e contexto. O arquivo CSV, tabela de valores separados por vírgulas, usa ponto decimal; JSON, formato estruturado do contexto, usa booleanos true e false sem aspas. Processamento sem erro confirma execução, enquanto a conclusão exige evidência, confiança e regras conferidas. Preservar versão, entradas, comandos e saídas e classificar valores exatos antes do arredondamento da apresentação.</desc>
+  <defs><marker id="arrow-14.7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-14.7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="465" height="202" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="40" y="20" width="465" height="58" rx="12" fill="#e2eceb" stroke="#34464b" stroke-width="1.5"/>
+    <text x="272.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Processamento</text>
+    <path d="M 64 128 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 64 170 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <rect x="575" y="20" width="465" height="202" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="575" y="20" width="465" height="58" rx="12" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="807.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Validação do diagnóstico</text>
+    <path d="M 599 128 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 599 170 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <text x="64" y="112" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Entrada</text>
+    <text x="205" y="112" font-size="17" text-anchor="start" font-weight="400" fill="#233238">CSV e contexto JSON</text>
+    <text x="599" y="112" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Entrada</text>
+    <text x="740" y="112" font-size="17" text-anchor="start" font-weight="400" fill="#233238">IDs, críticas e tipos conferidos</text>
+    <text x="64" y="154" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Verifica</text>
+    <text x="205" y="154" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Leitura e aritmética</text>
+    <text x="599" y="154" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Verifica</text>
+    <text x="740" y="154" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Evidência, rubrica e confiança</text>
+    <text x="64" y="196" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Saída</text>
+    <text x="205" y="196" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Resultado da calculadora</text>
+    <text x="599" y="196" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Saída</text>
+    <text x="740" y="196" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Regras e casos confrontados</text>
+    <rect x="40" y="232" width="1000" height="48" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540.0" y="262.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Conferir 50 IDs únicos e tipos; classificar o valor exato antes do arredondamento.</text>
+  </g>
+</svg>

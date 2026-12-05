@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P01">
+  <title id="title">Preparar um conjunto de respostas defensável</title>
+  <desc id="description">Cada resposta identifica rubrica, casos, registros, exceções, nota e confiança. As onze críticas oficiais são G1, G2, G4, G5, P4, D2, L2, L3, L5, O1 e O2. A marca orienta revisão de gates e contenções; outras perguntas também podem revelar requisito essencial. Em auditoria/investimento, crítica inconclusiva impede sustentar nível 3 ou 4. Condições faltantes geram trabalho e evidência de remediação identificáveis.</desc>
+  <defs><marker id="arrow-13.7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-13.7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="260" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <rect x="64" y="44" width="212" height="130" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="170.0" y="86.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Resposta</text>
+    <text x="170.0" y="120.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Rubrica e casos</text>
+    <text x="170.0" y="146.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Registros e exceções</text>
+    <rect x="316" y="32" width="200" height="154" rx="18" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="416.0" y="86.0" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Conferência</text>
+    <text x="416.0" y="120.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Nota e confiança</text>
+    <text x="416.0" y="146.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Condição faltante</text>
+    <rect x="556" y="44" width="200" height="130" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="656.0" y="86.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Críticas</text>
+    <text x="656.0" y="120.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">11 marcas oficiais</text>
+    <text x="656.0" y="146.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Revisão de gates</text>
+    <rect x="796" y="44" width="220" height="130" rx="8" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="906.0" y="86.0" font-size="21" text-anchor="middle" font-weight="700" fill="#233238">Cálculo</text>
+    <text x="906.0" y="120.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Lacunas explícitas</text>
+    <text x="906.0" y="146.0" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Notas sustentadas</text>
+    <path d="M 276 109 H 304" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-13.7)" data-connector="true"/>
+    <path d="M 516 109 H 544" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-13.7)" data-connector="true"/>
+    <path d="M 756 109 H 784" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-13.7)" data-connector="true"/>
+    <path d="M 416 186 V 212" fill="none" stroke="#30585b" stroke-width="1.8" stroke-dasharray="6 4" data-connector="true"/>
+    <rect x="64" y="212" width="952" height="68" rx="8" fill="#ffffff" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540" y="240" font-size="17" text-anchor="middle" font-weight="700" fill="#30585b">Em auditoria/investimento, crítica inconclusiva impede sustentar nível 3 ou 4.</text>
+    <text x="540" y="264" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Preservar rubrica, evidência, confiança e pendências antes da agregação.</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P06">
+  <title id="title">Quando concentrar a execução</title>
+  <desc id="description">A execução central reúne construção e aprendizado e exige responsável e custeio definidos. O destino da operação admite duas escolhas: transferir para uma equipe que demonstra capacidade de executar e operar, ou manter um serviço especializado comum com continuidade financiada, substituição de pessoas e critérios de serviço. A manutenção e as novas demandas disputam a capacidade do núcleo.</desc>
+  <defs>
+    <marker id="arrow-32" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238" text-anchor="middle">
+    <rect x="40" y="20" width="1000" height="260" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+
+    <rect x="64" y="72" width="248" height="156" rx="10" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="188" y="112" font-size="22" font-weight="700">Execução central</text>
+    <text x="188" y="146" font-size="17">Construção e aprendizado</text>
+    <text x="188" y="178" font-size="17">Responsável e custeio</text>
+
+    <g fill="none" stroke="#34464b" stroke-width="1.8" data-connector="destinos">
+      <path d="M 312 150 H 356 M 356 88 V 212"/>
+      <path d="M 356 88 H 388" marker-end="url(#arrow-32)"/>
+      <path d="M 356 212 H 388" marker-end="url(#arrow-32)"/>
+    </g>
+    <g fill="#e2eceb" stroke="#30585b" stroke-width="1.5">
+      <rect x="400" y="38" width="240" height="100" rx="8"/>
+      <rect x="400" y="162" width="240" height="100" rx="8"/>
+    </g>
+    <g fill="#ffffff" stroke="#34464b" stroke-width="1.5">
+      <rect x="664" y="38" width="352" height="100" rx="8"/>
+      <rect x="664" y="162" width="352" height="100" rx="8"/>
+    </g>
+
+    <text x="520" y="78" font-size="22" font-weight="700">Transferência</text>
+    <text x="520" y="110" font-size="17" fill="#30585b">Equipe receptora</text>
+    <text x="840" y="78" font-size="20" font-weight="700">Capacidade demonstrada</text>
+    <text x="840" y="110" font-size="17">Executar e operar</text>
+
+    <text x="520" y="202" font-size="22" font-weight="700">Serviço comum</text>
+    <text x="520" y="234" font-size="17" fill="#30585b">Escopo duradouro</text>
+    <text x="840" y="202" font-size="20" font-weight="700">Continuidade financiada</text>
+    <text x="840" y="234" font-size="17">Substituição e critérios de serviço</text>
+  </g>
+</svg>

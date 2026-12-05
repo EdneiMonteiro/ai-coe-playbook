@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description">
+  <title id="title">Relação entre maturidade, autorização de uso e avaliação de resultados</title>
+  <desc id="description">Contraste bilateral entre capacidade institucional (diagnóstico de maturidade da organização, em que cada condição obrigatória requer exame próprio) e autorização de uso (exame específico da solução quanto a finalidade, exposição e dependências), articulados com a medição de valor por qualidade, esforço, custo e consequências.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="465" height="186" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="40" y="20" width="465" height="52" rx="12" fill="#e2eceb" stroke="#34464b" stroke-width="1.5"/>
+    <text x="272" y="53" text-anchor="middle" font-size="20" font-weight="700">Capacidade institucional</text>
+
+    <rect x="575" y="20" width="465" height="186" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="575" y="20" width="465" height="52" rx="12" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="807" y="53" text-anchor="middle" font-size="20" font-weight="700">Autorização de cada uso</text>
+
+    <path d="M 516 114 H 564" fill="none" stroke="#30585b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+
+    <g fill="#ffffff" stroke="#b9cdcc" stroke-width="1.2">
+      <rect x="58" y="84" width="429" height="48" rx="6"/>
+      <rect x="58" y="142" width="429" height="48" rx="6"/>
+
+      <rect x="593" y="84" width="429" height="48" rx="6"/>
+      <rect x="593" y="142" width="429" height="48" rx="6"/>
+    </g>
+
+    <g font-size="16">
+      <text x="74" y="114"><tspan font-weight="700" fill="#30585b">Foco:</tspan> consistência de práticas, controles e resposta</text>
+      <text x="74" y="172"><tspan font-weight="700" fill="#30585b">Regra:</tspan> condição obrigatória exige verificação própria</text>
+
+      <text x="609" y="114"><tspan font-weight="700" fill="#30585b">Foco:</tspan> finalidade, público, dados e dependências</text>
+      <text x="609" y="172"><tspan font-weight="700" fill="#30585b">Regra:</tspan> falha localizada restringe o serviço afetado</text>
+    </g>
+
+    <rect x="40" y="220" width="1000" height="60" rx="10" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540" y="256" text-anchor="middle" font-size="17"><tspan font-weight="700" fill="#30585b">Medição de valor no trabalho:</tspan> qualidade do resultado, esforço de revisão, custo e consequências</text>
+  </g>
+</svg>

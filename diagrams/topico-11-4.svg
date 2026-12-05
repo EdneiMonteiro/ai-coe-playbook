@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P08">
+  <title id="title">Verificar a adoção dos mecanismos em cada aplicação</title>
+  <desc id="description">Plataforma verifica coleta e transporte; produto identifica versão, resultado e regra de alerta; operação demonstra recebimento, ação e procedimento. No método local, P5 representa observabilidade da plataforma e L4, monitoramento por aplicação. P5 pelo menos 3 e L4 no máximo 2 exigem registrar o risco e amostrar três soluções em produção, ou todas quando houver menos.</desc>
+  <defs><marker id="arrow-11.4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-11.4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="320" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="280" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <rect x="58" y="34" width="184" height="46" rx="6" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="150.0" y="63.0" font-size="17" text-anchor="middle" font-weight="700" fill="#233238">Verificação</text>
+    <rect x="252" y="34" width="236" height="46" rx="6" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="370.0" y="63.0" font-size="17" text-anchor="middle" font-weight="700" fill="#233238">Plataforma</text>
+    <rect x="500" y="34" width="236" height="46" rx="6" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="618.0" y="63.0" font-size="17" text-anchor="middle" font-weight="700" fill="#233238">Produto</text>
+    <rect x="748" y="34" width="272" height="46" rx="6" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="884.0" y="63.0" font-size="17" text-anchor="middle" font-weight="700" fill="#233238">Operação</text>
+    <rect x="58" y="92" width="184" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="150.0" y="120.0" font-size="16" text-anchor="middle" font-weight="700" fill="#30585b">Requisição</text>
+    <rect x="252" y="92" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="370.0" y="120.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Coleta e transporte</text>
+    <rect x="500" y="92" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="618.0" y="120.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Versão e resultado</text>
+    <rect x="748" y="92" width="272" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="884.0" y="120.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Localizar a execução</text>
+    <rect x="58" y="146" width="184" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="150.0" y="174.0" font-size="16" text-anchor="middle" font-weight="700" fill="#30585b">Alerta</text>
+    <rect x="252" y="146" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="370.0" y="174.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Entrega ao canal</text>
+    <rect x="500" y="146" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="618.0" y="174.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Regra pertinente</text>
+    <rect x="748" y="146" width="272" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="884.0" y="174.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Reconhecer e agir</text>
+    <rect x="58" y="200" width="184" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="150.0" y="228.0" font-size="16" text-anchor="middle" font-weight="700" fill="#30585b">Evidência</text>
+    <rect x="252" y="200" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="370.0" y="228.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Capacidade disponível</text>
+    <rect x="500" y="200" width="236" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="618.0" y="228.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Uso por aplicação</text>
+    <rect x="748" y="200" width="272" height="44" rx="6" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.3"/>
+    <text x="884.0" y="228.0" font-size="16" text-anchor="middle" font-weight="400" fill="#233238">Procedimento executado</text>
+    <rect x="40" y="256" width="1000" height="44" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540.0" y="284.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Regra local: P5 &gt;= 3 e L4 &lt;= 2 aciona a verificação de adoção.</text>
+  </g>
+</svg>

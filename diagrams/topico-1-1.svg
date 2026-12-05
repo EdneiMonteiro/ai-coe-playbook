@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description">
+  <title id="title">Da saída da IA aos efeitos no trabalho</title>
+  <desc id="description">A saída da IA passa por um portão de verificação (com informação, tempo e autoridade) antes de orientar uma decisão ou ação e produzir efeito no trabalho. A governança define o escopo e os erros relevantes, como detectar falhas e quem corrige ou suspende o uso.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238" text-anchor="middle">
+    <rect x="40" y="20" width="1000" height="260" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+
+    <g fill="#ffffff" stroke="#34464b" stroke-width="1.5">
+      <rect x="64" y="46" width="204" height="110" rx="8"/>
+      <rect x="510" y="46" width="204" height="110" rx="8"/>
+      <rect x="764" y="46" width="252" height="110" rx="8"/>
+    </g>
+
+    <rect x="308" y="38" width="162" height="126" rx="18" fill="#e2eceb" stroke="#30585b" stroke-width="1.8"/>
+
+    <g fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow)">
+      <path d="M 268 101 H 298"/>
+      <path d="M 470 101 H 500"/>
+      <path d="M 714 101 H 754"/>
+    </g>
+
+    <text x="166" y="88" font-size="21" font-weight="700">Saída da IA</text>
+    <text x="166" y="116" font-size="17">Sugere, seleciona</text>
+    <text x="166" y="138" font-size="17">ou redige</text>
+
+    <text x="389" y="68" font-size="13" font-weight="700" fill="#30585b">PORTÃO</text>
+    <text x="389" y="96" font-size="18" font-weight="700">Revisão humana</text>
+    <text x="389" y="120" font-size="15" fill="#30585b">Informação, tempo</text>
+    <text x="389" y="140" font-size="15" fill="#30585b">e poder de rejeitar</text>
+
+    <text x="612" y="88" font-size="21" font-weight="700">Decisão ou ação</text>
+    <text x="612" y="116" font-size="17">Pessoa utiliza o</text>
+    <text x="612" y="138" font-size="17">resultado na tarefa</text>
+
+    <text x="890" y="88" font-size="21" font-weight="700">Efeito no trabalho</text>
+    <text x="890" y="116" font-size="17">Apoia a atividade ou</text>
+    <text x="890" y="138" font-size="17">produz erro relevante</text>
+
+    <rect x="64" y="186" width="952" height="74" rx="8" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.5"/>
+    <path d="M 380 198 V 248 M 700 198 V 248" fill="none" stroke="#b9cdcc" stroke-width="1.2"/>
+
+    <text x="222" y="218" font-size="17" font-weight="700" fill="#30585b">Finalidade e risco</text>
+    <text x="222" y="242" font-size="16">Para que usar e quais erros importam</text>
+
+    <text x="540" y="218" font-size="17" font-weight="700" fill="#30585b">Detecção e relato</text>
+    <text x="540" y="242" font-size="16">Como identificar e comunicar falhas</text>
+
+    <text x="858" y="218" font-size="17" font-weight="700" fill="#30585b">Correção e interrupção</text>
+    <text x="858" y="242" font-size="16">Quem corrige e quem suspende o uso</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P03">
+  <title id="title">Distinguir o resultado de negócio da autorização técnica</title>
+  <desc id="description">Comparação por objeto, trabalho e evidência. Negócio e produto definem resultado pretendido, funções, revisão e critérios da atividade. A equipe técnica constrói e avalia componentes e comportamento, com amostras e limites explícitos. A revisão humana exige informação, tempo e autoridade para rejeitar. Patrocínio e comitê atuam conforme o mandato; aceitar risco residual requer delegação e a autorização de uso examina as condições pertinentes.</desc>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <g fill="#f1f6f5" stroke="#34464b" stroke-width="1.5">
+      <rect x="40" y="20" width="465" height="180" rx="12"/>
+      <rect x="575" y="20" width="465" height="180" rx="12"/>
+    </g>
+    <rect x="40" y="20" width="465" height="52" rx="12" fill="#e2eceb" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="575" y="20" width="465" height="52" rx="12" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <g text-anchor="middle" font-size="23" font-weight="700">
+      <text x="272.5" y="53">Negócio e produto</text>
+      <text x="807.5" y="53">Responsabilidade técnica</text>
+    </g>
+
+    <g fill="none" stroke="#b9cdcc" stroke-width="1">
+      <path d="M 64 119 H 481 M 64 157 H 481"/>
+      <path d="M 599 119 H 1016 M 599 157 H 1016"/>
+    </g>
+    <g font-size="17" font-weight="700" fill="#30585b">
+      <text x="64" y="103">Objeto</text>
+      <text x="64" y="141">Trabalho</text>
+      <text x="64" y="179">Evidência</text>
+      <text x="599" y="103">Objeto</text>
+      <text x="599" y="141">Trabalho</text>
+      <text x="599" y="179">Evidência</text>
+    </g>
+    <g font-size="17">
+      <text x="205" y="103">Resultado no processo</text>
+      <text x="205" y="141">Funções e revisão humana</text>
+      <text x="205" y="179">Critérios da atividade</text>
+      <text x="740" y="103">Comportamento da aplicação</text>
+      <text x="740" y="141">Componentes, código e testes</text>
+      <text x="740" y="179">Amostras e limites</text>
+    </g>
+
+    <rect x="40" y="208" width="1000" height="72" rx="10" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <g text-anchor="middle" font-size="17" fill="#30585b">
+      <text x="540" y="236">Revisão humana: informação, tempo e autoridade para rejeitar.</text>
+      <text x="540" y="264">Patrocínio e comitê: recursos e decisões conforme o mandato.</text>
+    </g>
+  </g>
+</svg>

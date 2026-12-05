@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P02">
+  <title id="title">Separar ambientes e controlar o percurso dos dados</title>
+  <desc id="description">Desenvolvimento, homologação e produção têm identidades, credenciais, dados, configurações e caminhos de comunicação separados. A promoção segue um percurso autorizado e testado. A equipe confere acesso entre ambientes, destinos de saída e comportamento quando uma dependência falha, preservando o tratamento de dados aprovado.</desc>
+  <defs><marker id="arrow-84" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-84" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="1000" height="260" rx="12" fill="#f1f6f5" stroke="#b9cdcc" stroke-width="1.5"/>
+    <rect x="64" y="38" width="280" height="166" rx="10" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="204" y="72" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Desenvolvimento</text>
+    <rect x="84" y="94" width="240" height="86" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="204" y="128" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Construção e depuração</text>
+    <text x="204" y="154" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Dados autorizados</text>
+    <rect x="400" y="38" width="280" height="166" rx="10" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="540" y="72" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Homologação</text>
+    <rect x="420" y="94" width="240" height="86" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540" y="128" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Candidata e testes</text>
+    <text x="540" y="154" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Acessos delimitados</text>
+    <rect x="736" y="38" width="280" height="166" rx="10" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="876" y="72" font-size="22" text-anchor="middle" font-weight="700" fill="#233238">Produção</text>
+    <rect x="756" y="94" width="240" height="86" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="876" y="128" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Usuários e tarefas reais</text>
+    <text x="876" y="154" font-size="17" text-anchor="middle" font-weight="400" fill="#233238">Operação preparada</text>
+    <path d="M 344 121 H 388" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-84)" data-connector="true"/>
+    <path d="M 680 121 H 724" fill="none" stroke="#34464b" stroke-width="1.8" marker-end="url(#arrow-84)" data-connector="true"/>
+    <rect x="64" y="226" width="952" height="44" rx="8" fill="#ffffff" stroke="#b9cdcc" stroke-width="1.5"/>
+    <text x="540.0" y="254.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Promoção autorizada; testar fronteiras de acesso e destinos de saída.</text>
+  </g>
+</svg>

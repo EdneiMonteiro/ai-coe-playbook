@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P03">
+  <title id="title">Treinamento e inferência no uso de dados</title>
+  <desc id="description">Comparação pelos mesmos critérios. O treinamento recebe exemplos para aprender padrões e ajusta os parâmetros do modelo. A inferência recebe um documento e seu contexto, mantém os parâmetros durante a consulta e produz classificação, previsão ou conteúdo. Cada uso dos dados exige examinar finalidade, retenção e reutilização, inclusive no serviço contratado. A avaliação do resultado acompanha a tarefa.</desc>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <g fill="#f1f6f5" stroke="#34464b" stroke-width="1.5">
+      <rect x="40" y="20" width="465" height="202" rx="12"/>
+      <rect x="575" y="20" width="465" height="202" rx="12"/>
+    </g>
+    <rect x="40" y="20" width="465" height="58" rx="12" fill="#e2eceb" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="575" y="20" width="465" height="58" rx="12" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <g text-anchor="middle" font-size="23" font-weight="700">
+      <text x="272.5" y="56">Treinamento</text>
+      <text x="807.5" y="56">Inferência</text>
+    </g>
+
+    <g fill="none" stroke="#b9cdcc" stroke-width="1">
+      <path d="M 64 128 H 481 M 64 170 H 481"/>
+      <path d="M 599 128 H 1016 M 599 170 H 1016"/>
+    </g>
+    <g font-size="17" font-weight="700" fill="#30585b">
+      <text x="64" y="112">Entrada</text>
+      <text x="64" y="154">Parâmetros</text>
+      <text x="64" y="196">Finalidade</text>
+      <text x="599" y="112">Entrada</text>
+      <text x="599" y="154">Parâmetros</text>
+      <text x="599" y="196">Finalidade</text>
+    </g>
+    <g font-size="18">
+      <text x="205" y="112">Exemplos selecionados</text>
+      <text x="205" y="154">Ajustados pelo processo</text>
+      <text x="205" y="196">Aprender padrões</text>
+      <text x="740" y="112">Documento e contexto</text>
+      <text x="740" y="154">Mantidos na consulta</text>
+      <text x="740" y="196">Classificar, prever ou gerar</text>
+    </g>
+
+    <rect x="40" y="232" width="1000" height="48" rx="10" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540" y="262" text-anchor="middle" font-size="18" fill="#30585b"><tspan font-weight="700">Cada uso dos dados:</tspan> examinar finalidade, retenção e reutilização.</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P03">
+  <title id="title">Construir duas trilhas ligadas pelo identificador da pergunta</title>
+  <desc id="description">A trilha numérica conserva notas, arquivos, contexto, pesos e saída executada. A trilha operacional conserva prática, evidência positiva e negativa, cobertura, confiança, avaliadores, reconciliação e decisão. O identificador da pergunta conecta as trilhas. Cada uso de uma mesma fonte aponta o trecho ou teste que sustenta o vínculo. Uma limitação de acesso permanece explicitamente registrada.</desc>
+  <defs><marker id="arrow-15.2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#34464b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="return-15.2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 2 1 L 8 5 L 2 9" fill="none" stroke="#30585b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <rect x="40" y="20" width="465" height="202" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="40" y="20" width="465" height="58" rx="12" fill="#e2eceb" stroke="#34464b" stroke-width="1.5"/>
+    <text x="272.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Trilha numérica</text>
+    <path d="M 64 128 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 64 170 H 481" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <rect x="575" y="20" width="465" height="202" rx="12" fill="#f1f6f5" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="575" y="20" width="465" height="58" rx="12" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <text x="807.5" y="56" font-size="23" text-anchor="middle" font-weight="700" fill="#233238">Trilha operacional</text>
+    <path d="M 599 128 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <path d="M 599 170 H 1016" fill="none" stroke="#b9cdcc" stroke-width="1.8"/>
+    <text x="64" y="112" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Objeto</text>
+    <text x="205" y="112" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Nota, contexto e pesos</text>
+    <text x="599" y="112" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Objeto</text>
+    <text x="740" y="112" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Prática, evidência e confiança</text>
+    <text x="64" y="154" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Vínculo</text>
+    <text x="205" y="154" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Versões e saída</text>
+    <text x="599" y="154" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Vínculo</text>
+    <text x="740" y="154" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Casos e decisão</text>
+    <text x="64" y="196" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Permite</text>
+    <text x="205" y="196" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Reproduzir o cálculo</text>
+    <text x="599" y="196" font-size="17" text-anchor="start" font-weight="700" fill="#30585b">Permite</text>
+    <text x="740" y="196" font-size="17" text-anchor="start" font-weight="400" fill="#233238">Examinar a sustentação</text>
+    <rect x="40" y="232" width="1000" height="48" rx="8" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540.0" y="262.0" font-size="17" text-anchor="middle" font-weight="400" fill="#30585b">Identificador da pergunta: ligar cálculo, evidência e decisão.</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description" xml:lang="pt-BR" data-pattern="P03">
+  <title id="title">Integrar capacidades organizacionais existentes</title>
+  <desc id="description">Duas alternativas examinadas pelos mesmos critérios. A integração às áreas existentes exige capacidade, tempo e competências para avaliar modelos e conteúdo. Uma estrutura separada pode atender necessidades de especialização ou exposição e precisa de capacidade própria e interfaces com as funções comuns. Segurança, risco, jurídico e proteção de dados conservam suas atribuições. As avaliações que exigem independência preservam outro avaliador competente.</desc>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#233238">
+    <g fill="#f1f6f5" stroke="#34464b" stroke-width="1.5">
+      <rect x="40" y="20" width="465" height="202" rx="12"/>
+      <rect x="575" y="20" width="465" height="202" rx="12"/>
+    </g>
+    <rect x="40" y="20" width="465" height="58" rx="12" fill="#e2eceb" stroke="#34464b" stroke-width="1.5"/>
+    <rect x="575" y="20" width="465" height="58" rx="12" fill="#ffffff" stroke="#34464b" stroke-width="1.5"/>
+    <g text-anchor="middle" font-size="23" font-weight="700">
+      <text x="272.5" y="56">Integrar áreas existentes</text>
+      <text x="807.5" y="56">Criar estrutura separada</text>
+    </g>
+
+    <g fill="none" stroke="#b9cdcc" stroke-width="1">
+      <path d="M 64 128 H 481 M 64 170 H 481"/>
+      <path d="M 599 128 H 1016 M 599 170 H 1016"/>
+    </g>
+    <g font-size="17" font-weight="700" fill="#30585b">
+      <text x="64" y="112">Condição</text>
+      <text x="64" y="154">Preparação</text>
+      <text x="64" y="196">Interfaces</text>
+      <text x="599" y="112">Condição</text>
+      <text x="599" y="154">Preparação</text>
+      <text x="599" y="196">Interfaces</text>
+    </g>
+    <g font-size="17">
+      <text x="205" y="112">Capacidade e tempo disponíveis</text>
+      <text x="205" y="154">Incorporar competências de IA</text>
+      <text x="205" y="196">Explicitar papéis nas áreas</text>
+      <text x="740" y="112">Especialização ou exposição</text>
+      <text x="740" y="154">Reservar capacidade própria</text>
+      <text x="740" y="196">Articular as funções comuns</text>
+    </g>
+
+    <rect x="40" y="232" width="1000" height="48" rx="10" fill="#e2eceb" stroke="#30585b" stroke-width="1.5"/>
+    <text x="540" y="262" text-anchor="middle" font-size="18" fill="#30585b">Segurança, risco, jurídico e proteção de dados mantêm suas atribuições.</text>
+  </g>
+</svg>
